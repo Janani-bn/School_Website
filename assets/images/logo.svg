@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80" role="img" aria-label="Sri Sankara Global Academy Logo">
+  <defs>
+    <linearGradient id="crestGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="crestBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Crest Emblem -->
+  <g transform="translate(10, 8)">
+    <!-- Outer Shield / Circle -->
+    <circle cx="32" cy="32" r="30" fill="url(#crestBlue)" stroke="#F59E0B" stroke-width="2.5" />
+    
+    <!-- Laurel Wreath Leaves (Left) -->
+    <path d="M16 36 C14 30 16 22 22 17 C21 21 21 27 24 31 Z" fill="#FBBF24" opacity="0.85" />
+    <path d="M14 42 C13 36 17 31 23 29 C21 34 22 39 21 44 Z" fill="#FBBF24" opacity="0.85" />
+    
+    <!-- Laurel Wreath Leaves (Right) -->
+    <path d="M48 36 C50 30 48 22 42 17 C43 21 43 27 40 31 Z" fill="#FBBF24" opacity="0.85" />
+    <path d="M50 42 C51 36 47 31 41 29 C43 34 42 39 43 44 Z" fill="#FBBF24" opacity="0.85" />
+
+    <!-- Open Book -->
+    <path d="M21 41 C26 39 30 40 32 43 C34 40 38 39 43 41 C42 47 37 46 32 49 C27 46 22 47 21 41 Z" fill="#FFFFFF" />
+    <path d="M32 43 L32 49" stroke="#1E3A8A" stroke-width="1.2" stroke-linecap="round" />
+
+    <!-- Flame of Knowledge / Torch -->
+    <path d="M32 18 C35 23 37 26 34 30 C32 28 32 26 30 25 C30 22 31 19 32 18 Z" fill="url(#crestGold)" />
+    <circle cx="32" cy="33" r="2" fill="#F59E0B" />
+
+    <!-- Academic Star on Top -->
+    <polygon points="32,8 33.5,12 37.5,12 34.2,14.5 35.5,18.5 32,16 28.5,18.5 29.8,14.5 26.5,12 30.5,12" fill="#F59E0B" />
+  </g>
+
+  <!-- Typography -->
+  <text x="82" y="33" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#0F284E" letter-spacing="0.5">SRI SANKARA</text>
+  <text x="82" y="52" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#D97706" letter-spacing="1.8">GLOBAL ACADEMY</text>
+  <text x="82" y="66" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="500" fill="#64748B" letter-spacing="1">LEARN • ASPIRE • ACHIEVE</text>
+</svg>
